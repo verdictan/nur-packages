@@ -15,7 +15,7 @@
 
     meta = {
       description = "Python client for the Verdictan gateway and API";
-      homepage = "https://github.com/verdictan/sdk";
+      homepage = "https://verdictan.com/docs/api/";
       license = pkgs.lib.licenses.mit;
       sourceProvenance = [ pkgs.lib.sourceTypes.fromSource ];
     };
